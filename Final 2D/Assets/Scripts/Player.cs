@@ -19,6 +19,13 @@ public class Player : MonoBehaviour
     private bool _isGrounded = true;
     private float _attackTime;
 
+    private void Awake()
+    {
+        _rigidBody = GetComponent<Rigidbody2D>();
+        _animator = GetComponent<Animator>();
+        _spriteRenderer = GetComponent<SpriteRenderer>();
+    }
+
     // ------------------------------------------------------------------------
     // Add a built-in UNITY METHOD that runs EVERY FRAME.
     // Detect input to move player left/right, jump, and kick
@@ -28,13 +35,13 @@ public class Player : MonoBehaviour
     {
         float horizontalInput = Input.GetAxis("Horizontal");
         _rigidBody.linearVelocity = new Vector2(horizontalInput * _speed, _rigidBody.linearVelocity.y);
-        if (Input.GetKey(KeyCode.Space) && _isGrounded)
+        if (Input.GetKey(KeyCode.W) && _isGrounded)
         {
             _isGrounded = false;
             _rigidBody.linearVelocity = new Vector2(_rigidBody.linearVelocity.x, _jump);
         }
         _attackTime -= Time.deltaTime;
-        if (Input.GetKey(KeyCode.Space) && _attackTime <= 0.0f)
+        if (Input.GetKeyDown(KeyCode.Space) && _attackTime <= 0.0f)
         {
             Kick();
         }

@@ -17,6 +17,7 @@ public class ChecklistItemUI : MonoBehaviour
 
         // Change our item sprite to the itemObject's SpriteRenderer's sprite.
         SpriteRenderer itemRenderer = itemObject.GetComponent<SpriteRenderer>();
+        _itemImage.sprite = itemRenderer.sprite;
 
     }
 
