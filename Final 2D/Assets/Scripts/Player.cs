@@ -34,7 +34,7 @@ public class Player : MonoBehaviour
     private void Update()
     {
         float horizontalInput = Input.GetAxis("Horizontal");
-        _rigidBody.linearVelocity = new Vector2(horizontalInput * _speed, _rigidBody.linearVelocity.y);
+        _rigidBody.linearVelocity = new Vector2(horizontalInput * _speed, _rigidBody.linearVelocity.y);     
         if (Input.GetKey(KeyCode.W) && _isGrounded)
         {
             _isGrounded = false;
@@ -89,16 +89,6 @@ public class Player : MonoBehaviour
         {
             _isGrounded = true;
             _animator.SetBool("Grounded", true);
-        }
-    }
-
-    private void OnCollisionExit2D(Collision2D collision)
-    {
-        string tag = collision.gameObject.tag;
-        if (tag.Equals("Ground") || tag.Equals("Platform"))
-        {
-            _isGrounded = false;
-            _animator.SetBool("Grounded", false);
         }
     }
 }
