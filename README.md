@@ -2,9 +2,6 @@
 ## Devlogs
 ### Milestone 1
 1. A technical problem I had was with the animation clips where the jump animation wouldn't play when the cat was moving. I fixed this by adding transitions in the Cat_Animator with transitions from idle to jump and walk to jump with the condition Grounded as true.
-2. Playtest 1: Your game was fun to play but some bugs I found were that the idle animation didn't play when the cat was idle and the final score wasn't calculated correctly with the rarity multipliers.
-Playtest 2:
-I liked playing your game and some improvements I would make is to make the items that the player needs to hit smaller as it takes up a lot of the space on the platform and there should be a background instead of one solid color.
 
 ### Milestone 2
 1. A technical problem I had was that I clipped through the walls I made for the scene and the platforms were showing behind the background. I fixed it by making the tag for the walls a platform so it is treated as a solid object and changed the order in layer in the Tilemap Renderer component so it appears in front.
