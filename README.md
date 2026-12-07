@@ -7,7 +7,7 @@ Playtest 2:
 I liked playing your game and some improvements I would make is to make the items that the player needs to hit smaller as it takes up a lot of the space on the platform and there should be a background instead of one solid color.
 
 ### Milestone 2
-TODO.
+1. A technical problem I had was that I clipped through the walls I made for the scene and the platforms were showing behind the background. I fixed it by making the tag for the walls a platform so it is treated as a solid object and changed the order in layer in the Tilemap Renderer component so it appears in front.
 
 ## Playtesting Reports
 ### Milestone 1
@@ -19,10 +19,10 @@ I liked playing your game and some changes I would make is to add more items and
 
 ### Milestone 2
 #### Report 1
-TODO.
+I think your game is very well done and polished and follows all of the rubric requirements. I think your kick animation should play a little faster so it looks like it has more power behind it and also there doesn't seem to be a dedicated jump animation for when the cat is jumping.
 
 #### Report 2
-TODO.
+I think your game is good but some problems I saw is that there is a shaking beer bottle in the middle of the screen which I don't know if it is intentional or not and that not every object that is in the checklist UI is there in the scene.
 
 ## Open-Source Assets
 - [Interior sprites](https://rcpstd.itch.io/interior-tileset-asset-pack-16x16)
